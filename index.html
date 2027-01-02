@@ -6,17 +6,35 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>My Portfolio | Front-End Developer</title>
+    <title>Aman Ullah | Front-End Developer</title>
 
-    <!-- Bootstrap CSS -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <meta name="description"
+        content="Aman Ullah - Front-End Developer creating modern, responsive and user-friendly websites.">
+
+    <meta name="author" content="Aman Ullah">
+    <meta name="theme-color" content="#E8EDF5">
+
+    <!-- Bootstrap -->
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+        rel="stylesheet">
 
     <!-- Font Awesome -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 
-    <!-- Custom CSS -->
+    <!-- Main CSS -->
     <link rel="stylesheet" href="style.css">
 
+    <!-- EmailJS SDK -->
+    <script
+        src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"
+        defer>
+    </script>
+
+    <!-- Main JavaScript -->
+    <script src="script.js" defer></script>
 </head>
 
 <body>
@@ -25,32 +43,50 @@
          NAVBAR
     ========================== -->
 
-    <nav class="nav-container">
+    <header>
+        <nav class="nav-container" aria-label="Main navigation">
 
-        <a href="#home" class="logo">Aman<span>.</span></a>
+            <a href="#home" class="logo">
+                Aman<span>.</span>
+            </a>
 
-        <ul class="nav-menu">
-            <li><a href="#home">Home</a></li>
-            <li><a href="#about">About</a></li>
-            <li><a href="#skills">Skills</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#journey">Journey</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul>
+            <ul class="nav-menu" id="primary-navigation">
 
-        <div class="nav-actions">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#journey">Journey</a></li>
+                <li><a href="#contact">Contact</a></li>
 
-            <button class="theme-btn" id="themeBtn" aria-label="Toggle theme">
-                ☀️
-            </button>
+            </ul>
 
-            <button class="menu-btn" id="menuBtn" aria-label="Open menu">
-                ☰
-            </button>
+            <div class="nav-actions">
 
-        </div>
+                <button
+                    type="button"
+                    class="theme-btn"
+                    id="themeBtn"
+                    aria-label="Toggle dark mode">
+                    ☀️
+                </button>
 
-    </nav>
+                <button
+                    type="button"
+                    class="menu-btn"
+                    id="menuBtn"
+                    aria-label="Open navigation menu"
+                    aria-controls="primary-navigation"
+                    aria-expanded="false">
+
+                    <i class="fa-solid fa-bars"></i>
+
+                </button>
+
+            </div>
+
+        </nav>
+    </header>
 
 
     <main>
@@ -61,53 +97,62 @@
 
         <section class="main-section" id="home">
 
-            <div class="row hero-container">
+            <div class="row hero-container align-items-center">
 
                 <div class="col-lg-6 col-12">
 
                     <p class="p1">WELCOME TO MY PORTFOLIO</p>
 
-                    <h1>Hi, I'm <span>Aman Ullah</span></h1>
+                    <h1>
+                        Hi, I'm <span>Aman Ullah</span>
+                    </h1>
 
-                    <h2 id="main-title">Front-End Developer</h2>
+                    <h2 id="main-title">
+                        Front-End Developer
+                    </h2>
 
                     <p class="p2">
-                        I create modern, responsive and user-friendly
-                        websites using HTML, CSS, Bootstrap and JavaScript.
+                        I build modern, responsive and user-friendly
+                        websites using HTML, CSS, Bootstrap and
+                        JavaScript. I focus on creating clean
+                        interfaces and smooth user experiences.
                     </p>
 
                     <div class="hero-buttons">
 
-                        <button class="btn1">
-                            <a href="#projects">View My Projects</a>
-                        </button>
+                        <a href="#projects" class="btn1">
+                            View My Projects
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
 
-                        <button class="btn2">
-                            <a href="#contact">Contact Me!</a>
-                        </button>
+                        <a href="#contact" class="btn2">
+                            Contact Me
+                            <i class="fa-solid fa-envelope"></i>
+                        </a>
 
                     </div>
 
                     <div class="main-icon">
 
-                        <a href="https://www.linkedin.com/in/rai-aman-ullah-271bb2442/"
+                        <a
+                            href="https://www.linkedin.com/in/rai-aman-ullah-271bb2442/"
                             target="_blank"
                             rel="noopener noreferrer"
-                            aria-label="LinkedIn Profile">
+                            aria-label="LinkedIn">
 
                             <i class="fa-brands fa-linkedin-in"></i>
 
-                        </a>  
-                        
-                        
-                        <a href="https://github.com/Aman-Ullah-25124"
+                        </a>
+
+                        <a
+                            href="https://github.com/Aman-Ullah-25124"
                             target="_blank"
                             rel="noopener noreferrer"
-                            aria-label="GitHub Profile"> 
-                           <i class="fa-brands fa-github"></i>
-                        </a>   
+                            aria-label="GitHub">
 
-                        <i class="fa-brands fa-facebook-f"></i>
+                            <i class="fa-brands fa-github"></i>
+
+                        </a>
 
                     </div>
 
@@ -117,7 +162,12 @@
                 <div class="col-lg-6 col-12 img-container">
 
                     <div class="img">
-                        <img src="my1.jpeg" alt="Aman Ullah">
+
+                        <img
+                            src="my.png"
+                            alt="Aman Ullah - Front-End Developer"
+                            fetchpriority="high">
+
                     </div>
 
                 </div>
@@ -133,53 +183,62 @@
 
         <section class="about-section" id="about">
 
-            <div class="row">
+            <div class="section-title">
 
-                <div class="col-12 section-title">
+                <h4>Discover</h4>
+                <h2>About Me</h2>
 
-                    <h4>Discover</h4>
-                    <h1>About Me</h1>
-
-                    <p>
-                        A little introduction about my work and background.
-                    </p>
-
-                </div>
+                <p>
+                    A little introduction about my background,
+                    interests and development journey.
+                </p>
 
             </div>
 
 
-            <div class="row g-4">
+            <div class="row g-4 align-items-center">
 
                 <div class="col-12 col-lg-6">
 
                     <div class="about-text">
 
-                        <h5>
-                            I'm a Front-End Developer passionate about
-                            creating modern web experiences.
-                        </h5>
+                        <h3>
+                            I'm a Front-End Developer passionate
+                            about creating modern web experiences.
+                        </h3>
 
                         <p>
-                            Hello! I'm a Front-End Developer with a strong
-                            interest in building clean, responsive, and
-                            user-friendly websites. I enjoy transforming
-                            creative ideas into functional web interfaces
-                            using HTML, CSS, JavaScript, and Bootstrap.
+                            Hello! I'm Aman Ullah, a Front-End
+                            Developer interested in building clean,
+                            responsive and user-friendly websites.
                         </p>
 
                         <p>
-                            I focus on writing clean code, creating
-                            attractive layouts, and making websites work
-                            smoothly across different screen sizes. I'm
-                            continuously improving my development skills
-                            and exploring new technologies to become a
-                            better developer.
+                            I enjoy transforming creative ideas into
+                            functional web interfaces using HTML,
+                            CSS, JavaScript and Bootstrap.
                         </p>
 
-                        <a href="Aman_Ullah_CV.pdf" class="about-btn">
+                        <p>
+                            I focus on writing organized code,
+                            developing attractive layouts and
+                            creating websites that work smoothly
+                            across different screen sizes.
+                        </p>
+
+                        <p>
+                            I'm continuously improving my development
+                            skills through practical projects.
+                        </p>
+
+                        <a
+                            href="Aman_Ullah_CV.pdf"
+                            class="about-btn"
+                            download>
+
                             <i class="fa-solid fa-download"></i>
                             Download CV
+
                         </a>
 
                     </div>
@@ -191,25 +250,35 @@
 
                     <div class="info-card">
 
-                        <p class="info-row">
-                            <strong>Name:</strong> Aman Ullah
-                        </p>
+                        <div class="info-row">
+                            <strong>Name:</strong>
+                            <span>Aman Ullah</span>
+                        </div>
 
-                        <p class="info-row">
-                            <strong>Role:</strong> Front-End Developer
-                        </p>
+                        <div class="info-row">
+                            <strong>Role:</strong>
+                            <span>Front-End Developer</span>
+                        </div>
 
-                        <p class="info-row">
-                            <strong>Education:</strong> DAE Computer Information Technology (CIT) from Govt. College of Technology Sahiwal.
-                        </p>
+                        <div class="info-row">
+                            <strong>Education:</strong>
+                            <span>DAE Computer Information Technology</span>
+                        </div>
 
-                        <p class="info-row">
-                            <strong>Location:</strong> Pakistan
-                        </p>
+                        <div class="info-row">
+                            <strong>College:</strong>
+                            <span>Government College of Technology Sahiwal</span>
+                        </div>
 
-                        <p class="info-row">
-                            <strong>Focus:</strong> Web Development
-                        </p>
+                        <div class="info-row">
+                            <strong>Location:</strong>
+                            <span>Pakistan</span>
+                        </div>
+
+                        <div class="info-row">
+                            <strong>Focus:</strong>
+                            <span>Front-End Web Development</span>
+                        </div>
 
                     </div>
 
@@ -229,10 +298,11 @@
             <div class="section-title">
 
                 <h4>My Expertise</h4>
-                <h1>Technical Skills</h1>
+                <h2>Technical Skills</h2>
 
                 <p>
-                    Technologies and tools I use to build websites.
+                    Technologies and tools I use to build
+                    modern websites.
                 </p>
 
             </div>
@@ -242,108 +312,108 @@
 
                 <div class="col-12 col-md-6 col-lg-4">
 
-                    <div class="skill-item">
+                    <article class="skill-item">
 
                         <i class="fa-brands fa-html5"></i>
 
                         <h3>HTML5</h3>
 
                         <p>
-                            Used to create the structure and content
-                            of web pages.
+                            Building semantic website structures
+                            and accessible web content.
                         </p>
 
-                    </div>
+                    </article>
 
                 </div>
 
 
                 <div class="col-12 col-md-6 col-lg-4">
 
-                    <div class="skill-item">
-
-                        <i class="fa-brands fa-js"></i>
-
-                        <h3>JavaScript</h3>
-
-                        <p>
-                            Used to make websites interactive
-                            and dynamic.
-                        </p>
-
-                    </div>
-
-                </div>
-
-
-                <div class="col-12 col-md-6 col-lg-4">
-
-                    <div class="skill-item">
+                    <article class="skill-item">
 
                         <i class="fa-brands fa-css3-alt"></i>
 
                         <h3>CSS3</h3>
 
                         <p>
-                            Used to style web pages with colors,
-                            layouts, and animations.
+                            Creating modern layouts, animations
+                            and responsive designs.
                         </p>
 
-                    </div>
+                    </article>
 
                 </div>
 
 
                 <div class="col-12 col-md-6 col-lg-4">
 
-                    <div class="skill-item">
+                    <article class="skill-item">
+
+                        <i class="fa-brands fa-js"></i>
+
+                        <h3>JavaScript</h3>
+
+                        <p>
+                            Developing interactive interfaces
+                            and dynamic website functionality.
+                        </p>
+
+                    </article>
+
+                </div>
+
+
+                <div class="col-12 col-md-6 col-lg-4">
+
+                    <article class="skill-item">
 
                         <i class="fa-brands fa-bootstrap"></i>
 
                         <h3>Bootstrap</h3>
 
                         <p>
-                            Used to build responsive websites
-                            with ready-made components.
+                            Building responsive layouts using
+                            Bootstrap components and utilities.
                         </p>
 
-                    </div>
+                    </article>
 
                 </div>
 
 
                 <div class="col-12 col-md-6 col-lg-4">
 
-                    <div class="skill-item">
+                    <article class="skill-item">
 
                         <i class="fa-brands fa-github"></i>
 
                         <h3>GitHub</h3>
 
                         <p>
-                            Used to store, manage, and share
-                            code repositories.
+                            Managing code repositories and
+                            project versions.
                         </p>
 
-                    </div>
+                    </article>
 
                 </div>
 
 
                 <div class="col-12 col-md-6 col-lg-4">
 
-                    <div class="skill-item">
+                    <article class="skill-item">
 
                         <i class="fa-solid fa-pen-ruler"></i>
 
                         <h3>UI/UX Design</h3>
 
                         <p>
-                            Creating clean, attractive, and
+                            Creating clean, attractive and
                             user-friendly interfaces.
                         </p>
 
-                    </div>
+                    </article>
 
                 </div>
 
@@ -361,83 +431,147 @@
             <div class="section-title">
 
                 <h4>My Work</h4>
-                <h1>Featured Projects</h1>
+                <h2>Featured Projects</h2>
 
                 <p>
                     A selection of projects demonstrating
-                    my development skills.
+                    my front-end development skills.
                 </p>
 
             </div>
 
 
-            <div class="row projects-container g-4 justify-content-center text-center">
+            <!-- PROJECT FILTER BUTTONS -->
+
+            <div class="project-filters">
+
+                <button
+                    type="button"
+                    class="filter-btn active"
+                    data-filter="all"
+                    aria-pressed="true">
+
+                    All
+
+                </button>
+
+                <button
+                    type="button"
+                    class="filter-btn"
+                    data-filter="javascript"
+                    aria-pressed="false">
+
+                    JavaScript
+
+                </button>
+
+                <button
+                    type="button"
+                    class="filter-btn"
+                    data-filter="html-css"
+                    aria-pressed="false">
+
+                    HTML & CSS
+
+                </button>
+
+            </div>
+
+
+            <div class="row projects-container g-4 justify-content-center">
+
+                <!-- PROJECT 1 -->
 
                 <div class="col-12 col-md-6 col-lg-4">
 
-                    <div class="project-item">
+                    <article
+                        class="project-item"
+                        data-category="javascript">
 
-                        <img src="to-do img.jpeg"
-                             alt="To-Do App Preview">
+                        <img
+                            src="to-do img.jpeg"
+                            alt="TaskFlow To-Do App"
+                            loading="lazy">
 
-                        <h3>To-Do App</h3>
+                        <h3>TaskFlow - To-Do App</h3>
 
                         <p>
-                            A task management app to add, edit, delete,
-                            and track daily tasks.
+                            A task management application that allows
+                            users to add, edit, delete and manage
+                            their daily tasks.
                         </p>
 
-                        <h4>Technologies Used:</h4>
+                        <h4>Technologies Used</h4>
 
-                        <p>HTML, CSS, JavaScript</p>
+                        <p class="project-tech">
+                            HTML5 · CSS3 · JavaScript
+                        </p>
 
-                    </div>
+                    </article>
 
                 </div>
 
 
+                <!-- PROJECT 2 -->
+
                 <div class="col-12 col-md-6 col-lg-4">
 
-                    <div class="project-item">
+                    <article
+                        class="project-item"
+                        data-category="javascript">
 
-                        <img src="cal-img.jpeg"
-                             alt="Modern Calculator Preview">
+                        <img
+                            src="cal-img.jpeg"
+                            alt="Modern Calculator"
+                            loading="lazy">
 
                         <h3>Modern Calculator</h3>
 
                         <p>
-                            A modern calculator for basic mathematical
-                            operations with keyboard support.
+                            A modern calculator supporting basic
+                            mathematical operations and keyboard
+                            interactions.
                         </p>
 
-                        <h4>Technologies Used:</h4>
+                        <h4>Technologies Used</h4>
 
-                        <p>HTML, CSS, JavaScript</p>
+                        <p class="project-tech">
+                            HTML5 · CSS3 · JavaScript
+                        </p>
 
-                    </div>
+                    </article>
 
                 </div>
 
 
+                <!-- PROJECT 3 -->
+
                 <div class="col-12 col-md-6 col-lg-4">
 
-                    <div class="project-item">
+                    <article
+                        class="project-item"
+                        data-category="html-css">
 
-                        <img src="form-img.jpeg"
-                             alt="Login & Signup Form Preview">
+                        <img
+                            src="form-img.jpeg"
+                            alt="Login and Signup Form"
+                            loading="lazy">
 
                         <h3>Login & Signup Form</h3>
 
                         <p>
-                            A responsive login and signup form with
-                            password visibility and validation.
+                            A responsive authentication interface
+                            featuring password visibility and
+                            client-side form validation.
                         </p>
 
-                        <h4>Technologies Used:</h4>
+                        <h4>Technologies Used</h4>
 
-                        <p>HTML, CSS, JavaScript</p>
+                        <p class="project-tech">
+                            HTML5 · CSS3 · JavaScript
+                        </p>
 
-                    </div>
+                    </article>
 
                 </div>
 
@@ -452,18 +586,14 @@
 
         <section class="journey-section" id="journey">
 
-            <div class="row">
+            <div class="section-title">
 
-                <div class="col-12 section-title">
+                <h4>My Background</h4>
+                <h2>Education & Journey</h2>
 
-                    <h4>My Background</h4>
-                    <h1>Education & Journey</h1>
-
-                    <p>
-                        My learning and development journey.
-                    </p>
-
-                </div>
+                <p>
+                    My education and front-end development journey.
+                </p>
 
             </div>
 
@@ -472,34 +602,36 @@
 
                 <div class="col-12 journey-container">
 
-                    <div class="journey-item">
+                    <article class="journey-item">
 
                         <h3>Current Education</h3>
 
-                        <h2>
+                        <h4>
                             Diploma in Computer Information Technology
-                        </h2>
+                        </h4>
 
                         <p>
-                            Studying computer technology and developing
-                            practical skills in web development.
+                            Studying computer technology while
+                            developing practical skills in
+                            front-end web development.
                         </p>
 
-                    </div>
+                    </article>
 
 
-                    <div class="journey-item">
+                    <article class="journey-item">
 
                         <h3>Professional Focus</h3>
 
-                        <h2>Frontend Development</h2>
+                        <h4>Front-End Development</h4>
 
                         <p>
-                            Building responsive interfaces and improving
-                            JavaScript skills through practical projects.
+                            Building responsive web interfaces
+                            and improving JavaScript skills
+                            through practical projects.
                         </p>
 
-                    </div>
+                    </article>
 
                 </div>
 
@@ -514,57 +646,71 @@
 
         <section class="contact-section" id="contact">
 
-            <div class="row">
+            <div class="section-title">
 
-                <div class="col-12 section-title">
+                <h4>Get In Touch</h4>
+                <h2>Let's Connect</h2>
 
-                    <h4>Get In Touch</h4>
-                    <h1>Let's Connect</h1>
-
-                    <p>
-                        Have a project or opportunity?
-                        Send me a message.
-                    </p>
-
-                </div>
+                <p>
+                    Have a project, collaboration or opportunity?
+                    Feel free to contact me.
+                </p>
 
             </div>
 
 
             <div class="row contact-container g-4 justify-content-center">
 
+                <!-- CONTACT INFORMATION -->
+
                 <div class="col-12 col-lg-6">
 
                     <div class="owner-data">
 
-                        <h4>Let's talk about your project</h4>
+                        <h3>Let's Talk About Your Project</h3>
 
                         <p>
-                            I'm interested in frontend development
+                            I'm interested in front-end development
                             projects, collaboration and learning
                             opportunities.
                         </p>
 
                         <h4>Email</h4>
 
-                        <p>raiamanullah@gmail.com</p>
+                        <p>
+                            <a href="mailto:raiamanullah25124@gmail.com">
+                                raiamanullah25124@gmail.com
+                            </a>
+                        </p>
 
                         <hr>
 
                         <h4>Location</h4>
 
-                        <p>Vehari, Punjab, Pakistan</p>
+                        <p>Pakistan</p>
 
                         <hr>
 
                         <h4>LinkedIn</h4>
 
-                        <p>Visit My Profile</p>
+                        <p>
+                            <a
+                                href="https://www.linkedin.com/in/rai-aman-ullah-271bb2442/"
+                                target="_blank"
+                                rel="noopener noreferrer">
+
+                                Visit My Profile
+
+                            </a>
+                        </p>
 
                         <hr>
 
                         <button type="button" id="copyEmail">
+
+                            <i class="fa-regular fa-copy"></i>
                             Copy Email
+
                         </button>
 
                     </div>
@@ -572,51 +718,79 @@
                 </div>
 
 
+                <!-- CONTACT FORM -->
+
                 <div class="col-12 col-lg-6">
 
-                    <form class="user-data">
+                    <form
+                        class="user-data"
+                        id="contactForm"
+                        novalidate>
 
-                        <label for="userName">Your Name:</label>
+                        <label for="userName">
+                            Your Name:
+                        </label>
 
                         <input
                             type="text"
                             id="userName"
-                            placeholder="Your Name"
-                            required
-                        >
+                            name="name"
+                            placeholder="Enter your name"
+                            minlength="2"
+                            maxlength="60"
+                            autocomplete="name"
+                            required>
 
 
-                        <label for="userEmail">Your Email:</label>
+                        <label for="userEmail">
+                            Your Email:
+                        </label>
 
                         <input
                             type="email"
                             id="userEmail"
-                            placeholder="Enter Email"
-                            required
-                        >
+                            name="email"
+                            placeholder="Enter your email"
+                            maxlength="120"
+                            autocomplete="email"
+                            required>
 
 
-                        <label for="subject">Subject:</label>
+                        <label for="subject">
+                            Subject:
+                        </label>
 
                         <input
                             type="text"
                             id="subject"
-                            placeholder="Subject"
-                            required
-                        >
+                            name="subject"
+                            placeholder="Enter subject"
+                            minlength="3"
+                            maxlength="100"
+                            required>
 
 
-                        <label for="message">Your Message:</label>
+                        <label for="message">
+                            Your Message:
+                        </label>
 
                         <textarea
                             id="message"
-                            placeholder="Your Message"
-                            required
-                        ></textarea>
+                            name="message"
+                            placeholder="Write your message here..."
+                            minlength="10"
+                            maxlength="2000"
+                            rows="6"
+                            required></textarea>
 
 
-                        <button type="submit">
+                        <button
+                            type="submit"
+                            id="sendMessageBtn">
+
+                            <i class="fa-solid fa-paper-plane"></i>
                             Send Message
+
                         </button>
 
                     </form>
@@ -631,48 +805,40 @@
 
 
     <!-- =========================
-         FOOTER SECTION
+         FOOTER
     ========================== -->
 
     <footer class="footer-section">
 
         <div class="footer-container">
 
-
-            <!-- Footer About -->
-
             <div class="footer-about">
 
                 <h2>Aman<span>.</span></h2>
 
                 <p>
-                    Frontend Developer passionate about creating
+                    Front-End Developer passionate about creating
                     modern, responsive and user-friendly websites.
                 </p>
 
             </div>
 
 
-            <!-- Quick Links -->
-
             <div class="footer-links">
 
                 <h3>Quick Links</h3>
 
                 <ul>
-
                     <li><a href="#home">Home</a></li>
                     <li><a href="#about">About</a></li>
                     <li><a href="#skills">Skills</a></li>
                     <li><a href="#projects">Projects</a></li>
+                    <li><a href="#journey">Journey</a></li>
                     <li><a href="#contact">Contact</a></li>
-
                 </ul>
 
             </div>
 
-
-            <!-- Social Links -->
 
             <div class="footer-social">
 
@@ -680,30 +846,23 @@
 
                 <div class="social-icons">
 
-                    <a href="https://github.com/Aman-Ullah-25124"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            aria-label="GitHub Profile"> 
-                           <i class="fa-brands fa-github"></i>
-                        </a>
+                    <a
+                        href="https://github.com/Aman-Ullah-25124"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label="GitHub">
 
+                        <i class="fa-brands fa-github"></i>
 
-                    <a href="https://www.linkedin.com/in/rai-aman-ullah-271bb2442/"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            aria-label="LinkedIn Profile">
+                    </a>
 
-                            <i class="fa-brands fa-linkedin-in"></i>
+                    <a
+                        href="https://www.linkedin.com/in/rai-aman-ullah-271bb2442/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label="LinkedIn">
 
-                        </a>
-
-
-                    <a href="https://facebook.com/"
-                       target="_blank"
-                       rel="noopener noreferrer"
-                       aria-label="Facebook">
-
-                        <i class="fa-brands fa-facebook-f"></i>
+                        <i class="fa-brands fa-linkedin-in"></i>
 
                     </a>
 
@@ -714,27 +873,23 @@
         </div>
 
 
-        <!-- Copyright -->
-
         <div class="footer-bottom">
 
             <p>
-                © <span id="currentYear"></span>
-                Aman. All Rights Reserved.
+                &copy; <span id="currentYear"></span>
+                Aman Ullah. All Rights Reserved.
             </p>
 
             <a href="#home" class="back-to-top">
-                Back to Top ↑
+
+                Back to Top
+                <i class="fa-solid fa-arrow-up"></i>
+
             </a>
 
         </div>
 
     </footer>
 
-
-    <!-- Custom JavaScript -->
-    <script src="script.js"></script>
-
 </body>
-
 </html>
